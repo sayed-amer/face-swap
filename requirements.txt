@@ -1,5 +1,5 @@
 # Gradio web UI
-gradio==4.44.1
+gradio==5.5.0
 huggingface_hub==0.25.2
 # InsightFace face swap (same versions verified working locally)
 insightface==2.1
