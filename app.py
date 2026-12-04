@@ -137,7 +137,8 @@ with gr.Blocks(title="تبديل الوجوه", css=CSS) as demo:
         fn=run_swap,
         inputs=[source_img, target_file],
         outputs=[out_image, out_video, status],
+    
+    show_api=False,
     )
-
 if __name__ == "__main__":
     demo.launch(server_name="0.0.0.0", server_port=7860, share=True)
