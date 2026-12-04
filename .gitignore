@@ -1,0 +1,19 @@
+# النماذج (تُنزَّل تلقائياً عند أول تشغيل، ولا تُرفع إلى GitHub)
+models/
+# نتائج التبديل وملفات المستخدم
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+# بايثون
+__pycache__/
+*.pyc
+venv/
+.venv/

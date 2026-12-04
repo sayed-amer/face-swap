@@ -1,0 +1,7 @@
+# Gradio web UI
+gradio==4.44.1
+# InsightFace face swap (same versions verified working locally)
+insightface==2.1
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
